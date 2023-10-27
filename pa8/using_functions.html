@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Learning JavaScript</title>
+
+    <meta name="description" content="Learning a variey of things you can do with JavaScript">
+    <meta name="keywords" content="JavaScript, functions, buttons, variables, operators">
+    <meta name="author" content="Linda DuHadway">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="jsstyle.css">
+</head>
+
+<body>
+
+    <h1>Using buttons, functions, and the onclick Event</h1>
+
+
+    <section>
+        <h2>Build a Menu</h2>
+
+        <div class="row">
+            <div class="input col-8">
+                <p>
+                    <label for="mainDish">Enter a main dish:</label>
+                    <input type="text" id="mainDish">
+                </p>
+                <p>
+                    <label for="sideDish1">Enter a side dish:</label>
+                    <input type="text" id="sideDish1">
+                </p>
+                <p>
+                    <label for="sideDish2">Enter another side dish:</label>
+                    <input type="text" id="sideDish2">
+                </p>
+
+            </div>
+
+            <div class="button col-4">
+                <button onclick="printMenu()">Print Menu</button>
+
+            </div>
+        </div>
+
+        <h3 id="menuOutput">Menu</h3>
+    </section>
+
+
+    <section>
+        <h2>Average Quiz Scores</h2>
+
+        <div class="row">
+            <div class="input col-8">
+                <p>
+                    <label for="quiz1">Enter the score for quiz 1:</label>
+                    <input type="text" id="quiz1">
+                </p>
+                <p>
+                    <label for="quiz2">Enter the score for quiz 2:</label>
+                    <input type="text" id="quiz2">
+                </p>
+                <p>
+                    <label for="quiz3">Enter the score for quiz 3:</label>
+                    <input type="text" id="quiz3">
+                </p>
+
+            </div>
+            <div class="button col-4">
+                <button onclick="computeAverage()">Compute Average</button>
+
+            </div>
+        </div>
+
+        <h3 id="averageOutput">Average</h3>
+    </section>
+
+    <section>
+        <h2>Volume of a Sphere</h2>
+
+        <div class="row">
+            <div class="input col-8">
+                <p>
+                    <label for="sphereRadius">Enter the radius of the sphere:</label>
+                    <input type="text" id="sphereRadius">
+                </p>
+
+            </div>
+            <div class="button col-4 short">
+                <button onclick="computeSphereVolume()">Compute Volume</button>
+
+            </div>
+        </div>
+
+        <h3 id="volumeOutput">Volume</h3>
+    </section>
+    <script src="script.js"></script>
+</body>
+
+</html>
